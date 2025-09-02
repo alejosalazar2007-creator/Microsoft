@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación</title>
+    <style>
+        body{
+            background-image: url(IMG/fondo\ microsoft.svg); 
+            font-family: 'Inter', sans-serif; 
+            margin: 0;
+            padding: 0;
+            color: #f5f9fc;
+            line-height: 1.6;
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh; 
+            align-content: space-around;
+        }
+
+        
+        .contacto{
+            width: 90%; 
+            max-width: 600px; 
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #292929;
+            border-radius: 10px; 
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); 
+            text-align: center;
+        }
+
+        .contacto h2{
+            margin-bottom: 10px; 
+            text-align: center;
+            font-size: 1.875rem; 
+        }
+
+        .contacto p{
+            margin-bottom: 20px;
+            font-size: 1rem; 
+        }
+
+
+        form {
+            
+            margin: 0 auto; 
+            width: 100%;
+            max-width: 400px; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+        }
+
+        form .dato{
+            width: 100%;
+        }
+
+        form .dato label{
+            display: block;
+            margin-bottom: 8px; 
+            font-weight: bold;
+            text-align: left; 
+        }
+
+        form .dato input{
+            background-color: #555454;
+            width: 100%;
+            padding: 11px;
+            font-size: 14px;
+            border: 1px solid rgb(149, 144, 144);
+            border-radius: 5px;
+            box-sizing: border-box;
+            color: #f5f9fc;
+        }
+
+        .recupera, .seguir{
+            display: block;
+            width: 100%; 
+            padding: 10px; 
+            font-size: 1rem;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-bottom: 15px; 
+            transition: background-color 0.3s ease; 
+        }
+
+        .recupera{
+            background-color: transparent; 
+            color: #49A3F2;
+            text-align: left;
+        }
+
+        .recupera:hover{
+            text-decoration: underline; 
+        }
+
+        .seguir{
+            background-color: #399ef6;
+            color: #f3f4f6;
+        }
+
+        form .seguir:hover{
+            background-color: rgb(81, 153, 246);
+        }
+
+        .crear-cuenta{
+            font-size: 0.875rem; 
+            color: #f5f9fc;
+            margin-top: 10px; 
+        }
+
+        .crear-cuenta a{
+            color: #49A3F2;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .crear-cuenta a:hover{
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section class="contacto">
+           
+            <img src="IMG/logo microsoft.png">
+            <h2>Iniciar sesión</h2>
+            <p>Usar su cuenta de Microsoft</p>
+            <form action="#" method="post"> 
+                <div class="dato">
+                    <label for="Usuario"></label required>
+                    <input type="text" id="Usuario" name="Usuario" placeholder="Correo electrónico o número de teléfono" required>
+                </div>
+                <button class="recupera" type="button">¿Olvidaste tu nombre de usuario?</button>
+                <button class="seguir" type="submit">Siguiente</button>
+                <div class="crear-cuenta">
+                    ¿Es nuevo en Microsoft? <a href="#">Crear una cuenta</a>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
